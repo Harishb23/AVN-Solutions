@@ -121,7 +121,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenProjectModal }
                   rel="noopener noreferrer"
                   className="footer-c-link"
                 >
-                  WhatsApp: +91 98401 23890
+                  WhatsApp: +91 9940222616
                 </a>
               </div>
             </div>

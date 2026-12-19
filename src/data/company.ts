@@ -73,7 +73,7 @@ export const companyDetails: CompanyData = {
   phone: {
     display: '044-24501688',
     tel: '+914424501688',
-    mobile: '+919840123890'
+    mobile: '+919940222616'
   },
   email: {
     general: 'contact@avnsolutions.in',
@@ -81,7 +81,7 @@ export const companyDetails: CompanyData = {
     support: 'support@avnsolutions.in'
   },
   whatsapp: {
-    number: '+919840123890',
+    number: '+919940222616',
     prefillMessage: 'Hello AVN Solutions, I would like to discuss an Audio Visual project in Chennai.'
   },
   businessHours: {
